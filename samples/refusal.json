@@ -1,0 +1,28 @@
+{
+  "query": "What is the capital of France?",
+  "status": "refused",
+  "answer": "No relevant content in the corpus.",
+  "citations": [],
+  "retrieved": [],
+  "tool_calls": [],
+  "confidence": {
+    "score": 0.0,
+    "level": "low"
+  },
+  "missing_information": [
+    "A human should check the source documents for this question."
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "empty retrieval"
+  ],
+  "usage": {
+    "model": "offline-extractive",
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "estimated_cost_usd": 0.0,
+    "latency_ms": 1,
+    "tokens_estimated": false
+  }
+}

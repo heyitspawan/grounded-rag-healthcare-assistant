@@ -1,0 +1,54 @@
+{
+  "query": "Is member MBR-1003 coverage active?",
+  "status": "answered",
+  "answer": "MBR-1003 coverage is inactive on Medicare Advantage HMO (mock), effective through 2025-12-31. [tool:1]",
+  "citations": [
+    {
+      "source_id": "tool:1",
+      "document": "external tool",
+      "section": "result",
+      "quote": "MBR-1003 coverage is inactive on Medicare Advantage HMO (mock), effective through 2025-12-31."
+    }
+  ],
+  "retrieved": [
+    {
+      "chunk_id": "policy_meat#2",
+      "score": 0.131
+    },
+    {
+      "chunk_id": "note_copd#2",
+      "score": 0.13
+    },
+    {
+      "chunk_id": "note_copd#1",
+      "score": 0.105
+    }
+  ],
+  "tool_calls": [
+    {
+      "source_id": "tool:1",
+      "name": "check_eligibility",
+      "arguments": {
+        "member_id": "MBR-1003"
+      },
+      "ok": true,
+      "result": "{\"found\": true, \"member_id\": \"MBR-1003\", \"active\": false, \"plan\": \"Medicare Advantage HMO (mock)\", \"effective_through\": \"2025-12-31\", \"summary\": \"MBR-1003 coverage is inactive on Medicare Advantage HMO (mock), effective through 2025-12-31.\"}"
+    }
+  ],
+  "confidence": {
+    "score": 0.87,
+    "level": "high"
+  },
+  "missing_information": [],
+  "needs_human_review": false,
+  "review_reasons": [],
+  "usage": {
+    "model": "offline-extractive",
+    "llm_calls": 2,
+    "input_tokens": 1576,
+    "output_tokens": 74,
+    "estimated_cost_usd": 0.000749,
+    "latency_ms": 2,
+    "tokens_estimated": true
+  }
+}

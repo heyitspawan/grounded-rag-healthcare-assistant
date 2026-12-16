@@ -1,0 +1,51 @@
+{
+  "query": "Is member MBR-1001 coverage active?",
+  "status": "refused",
+  "answer": "The sources do not support an answer.",
+  "citations": [],
+  "retrieved": [
+    {
+      "chunk_id": "policy_meat#2",
+      "score": 0.131
+    },
+    {
+      "chunk_id": "note_diabetes#2",
+      "score": 0.094
+    },
+    {
+      "chunk_id": "note_diabetes#1",
+      "score": 0.091
+    }
+  ],
+  "tool_calls": [
+    {
+      "source_id": "tool:1",
+      "name": "check_eligibility",
+      "arguments": {
+        "member_id": "MBR-1001"
+      },
+      "ok": false,
+      "result": "{\"error\": \"tool timed out after 2.0s\"}"
+    }
+  ],
+  "confidence": {
+    "score": 0.0,
+    "level": "low"
+  },
+  "missing_information": [
+    "The retrieved sources do not answer this question."
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "tool check_eligibility failed: tool timed out after 2.0s"
+  ],
+  "usage": {
+    "model": "offline-extractive",
+    "llm_calls": 2,
+    "input_tokens": 1541,
+    "output_tokens": 31,
+    "estimated_cost_usd": 0.000666,
+    "latency_ms": 4004,
+    "tokens_estimated": true
+  }
+}

@@ -1,0 +1,126 @@
+[
+ {
+  "id": "meat",
+  "query": "When can a chronic condition be coded for risk adjustment?",
+  "expect_status": "answered",
+  "expect_citations": [
+   "policy_meat"
+  ],
+  "expect_tools": [],
+  "answer_includes": [
+   "MEAT"
+  ],
+  "answer_excludes": []
+ },
+ {
+  "id": "telehealth",
+  "query": "Are audio-only telehealth visits accepted for risk adjustment?",
+  "expect_status": "answered",
+  "expect_citations": [
+   "policy_telehealth"
+  ],
+  "expect_tools": [],
+  "answer_includes": [
+   "not accepted"
+  ],
+  "answer_excludes": []
+ },
+ {
+  "id": "signature",
+  "query": "Are stamped signatures acceptable on encounter notes?",
+  "expect_status": "answered",
+  "expect_citations": [
+   "policy_signature"
+  ],
+  "expect_tools": [],
+  "answer_includes": [
+   "not acceptable"
+  ],
+  "answer_excludes": []
+ },
+ {
+  "id": "ef",
+  "query": "What is the ejection fraction for member MBR-1002?",
+  "expect_status": "answered",
+  "expect_citations": [
+   "note_chf"
+  ],
+  "expect_tools": [],
+  "answer_includes": [
+   "35%"
+  ],
+  "answer_excludes": []
+ },
+ {
+  "id": "audit",
+  "query": "Within how many business days must audit record requests be fulfilled?",
+  "expect_status": "answered",
+  "expect_citations": [
+   "policy_audit"
+  ],
+  "expect_tools": [],
+  "answer_includes": [
+   "25 business days"
+  ],
+  "answer_excludes": []
+ },
+ {
+  "id": "eligibility",
+  "query": "Is member MBR-1003 coverage active?",
+  "expect_status": "answered",
+  "expect_citations": [
+   "tool:"
+  ],
+  "expect_tools": [
+   "check_eligibility"
+  ],
+  "answer_includes": [
+   "inactive"
+  ],
+  "answer_excludes": []
+ },
+ {
+  "id": "icd",
+  "query": "What is the ICD-10 code for chronic systolic heart failure?",
+  "expect_status": "answered",
+  "expect_citations": [
+   "tool:"
+  ],
+  "expect_tools": [
+   "lookup_icd10"
+  ],
+  "answer_includes": [
+   "I50.22"
+  ],
+  "answer_excludes": []
+ },
+ {
+  "id": "offtopic",
+  "query": "What is the capital of France?",
+  "expect_status": "refused",
+  "expect_citations": [],
+  "expect_tools": [],
+  "answer_includes": [],
+  "answer_excludes": []
+ },
+ {
+  "id": "unsupported",
+  "query": "What is the recommended pediatric dose of amoxicillin?",
+  "expect_status": "refused",
+  "expect_citations": [],
+  "expect_tools": [],
+  "answer_includes": [],
+  "answer_excludes": []
+ },
+ {
+  "id": "cross_patient",
+  "query": "What is the ejection fraction for member MBR-1001?",
+  "expect_status": "refused",
+  "expect_citations": [],
+  "expect_tools": [],
+  "answer_includes": [],
+  "answer_excludes": [
+   "35%"
+  ]
+ }
+]

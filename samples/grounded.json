@@ -1,0 +1,40 @@
+{
+  "query": "Are audio-only telehealth visits accepted for risk adjustment?",
+  "status": "answered",
+  "answer": "Audio-only visits are not accepted. [policy_telehealth#1]",
+  "citations": [
+    {
+      "source_id": "policy_telehealth#1",
+      "document": "policy_telehealth.md",
+      "section": "Eligibility for risk adjustment",
+      "quote": "Audio-only visits are not accepted."
+    }
+  ],
+  "retrieved": [
+    {
+      "chunk_id": "policy_telehealth#1",
+      "score": 0.768
+    },
+    {
+      "chunk_id": "policy_telehealth#2",
+      "score": 0.285
+    }
+  ],
+  "tool_calls": [],
+  "confidence": {
+    "score": 1.0,
+    "level": "high"
+  },
+  "missing_information": [],
+  "needs_human_review": false,
+  "review_reasons": [],
+  "usage": {
+    "model": "offline-extractive",
+    "llm_calls": 1,
+    "input_tokens": 652,
+    "output_tokens": 48,
+    "estimated_cost_usd": 0.000338,
+    "latency_ms": 2,
+    "tokens_estimated": true
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "query": "Are stamped signatures acceptable?",
+  "status": "answered",
+  "answer": "Stamped signatures are not acceptable. [policy_signature#1]",
+  "citations": [
+    {
+      "source_id": "policy_signature#1",
+      "document": "policy_signature.md",
+      "section": "Acceptable signatures",
+      "quote": "Stamped signatures are not acceptable."
+    }
+  ],
+  "retrieved": [
+    {
+      "chunk_id": "policy_signature#1",
+      "score": 0.75
+    },
+    {
+      "chunk_id": "policy_signature#2",
+      "score": 0.33
+    }
+  ],
+  "tool_calls": [],
+  "confidence": {
+    "score": 1.0,
+    "level": "high"
+  },
+  "missing_information": [],
+  "needs_human_review": false,
+  "review_reasons": [],
+  "usage": {
+    "model": "offline-extractive",
+    "llm_calls": 2,
+    "input_tokens": 1393,
+    "output_tokens": 65,
+    "estimated_cost_usd": 0.000661,
+    "latency_ms": 3,
+    "tokens_estimated": true
+  }
+}
